@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Game Server Status</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Game Server Status</h1>
+    <input type="text" id="searchInput" placeholder="Search game or service..." />
+  </header>
+
+  <main id="services">
+
+    <!-- PSN -->
+    <div class="service">
+      <button class="service-header">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Playstation_logo_colour.svg" alt="PSN">
+        <span>PlayStation Network</span>
+        <span class="arrow">▼</span>
+      </button>
+      <div class="psn-embed">
+        <iframe
+          src="https://status.playstation.com"
+          width="100%"
+          height="500"
+          style="border: none; border-radius: 8px;"
+          loading="lazy">
+        </iframe>
+      </div>
+
+
+    <!-- Xbox -->
+    <div class="service">
+      <button class="service-header">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Xbox_one_logo.svg/1280px-Xbox_one_logo.svg.png" alt="Xbox">
+        <span>Xbox Live</span>
+        <span class="arrow">▼</span>
+      </button>
+      <div class="service-content">
+        <iframe
+          src="https://support.xbox.com/en-US/xbox-live-status"
+          style="width:100%; height:600px; border:none; border-radius:8px;"
+          loading="lazy"
+        ></iframe>
+      </div>
+
+    <!-- R6 -->
+    <div class="service" >
+      <button class="service-header">
+        <img src="https://i.pinimg.com/564x/8c/c4/92/8cc492be438c76b99371d691d23cff8f.jpg" alt="Ubisoft">
+        <span>Rainbow 6 Siege (R6)</span>
+        <span class="arrow">▼</span>
+      </button>
+        <div class="service-content">
+        <p>
+          Official Ubisoft server status for Rainbow Six Siege:
+        </p>
+
+        <a
+          href="https://www.ubisoft.com/en-us/game/rainbow-six/siege/status"
+          target="_blank"
+          rel="noopener"
+          class="official-link"
+        >
+          View Rainbow Six Siege server status ↗
+        </a>
+      </div>
+
+    <div class="service-content">
+      <p>Rainbow Six Siege server status</p>
+      <a href="https://www.ubisoft.com/en-us/game/rainbow-six/siege/status"
+        target="_blank" rel="noopener">
+        View official Ubisoft status ↗
+      </a>
+</div>
+
+    </div>
+
+    <!-- Epic Games -->
+    <div class="service" data-games="fortnite rocket league fall guys">
+      <button class="service-header">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/3/31/Epic_Games_logo.svg" alt="Epic Games">
+        <span>Epic Games</span>
+        <span class="arrow">▼</span>
+      </button>
+
+      <div class="service-content">
+        <iframe
+          src="https://status.epicgames.com"
+          style="width:100%; height:600px; border:none; border-radius:8px;"
+          loading="lazy">
+        </iframe>
+      </div>
+    </div>
+
+    <!-- Activision -->
+<div class="service" data-games="cod warzone bo7 bo6 bo5 bo4 bo3 bo2 cold war vanguard mw mw2 mw3 iw wwii ghosts advanced warfare skylanders crash tony hawk">
+  <button class="service-header">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Activision.svg/3840px-Activision.svg.png" alt="Activision">
+    <span>Activision</span>
+    <span class="arrow">▼</span>
+  </button>
+
+  <div class="service-content">
+
+    <ul class="game-links">
+      <li>
+        <a href="https://support.activision.com/onlineservices.Call%20of%20Duty:%20Black%20Ops%207.html" target="_blank" rel="noopener">
+          Call of Duty: Black Ops 7 ↗
+        </a>
+      </li>
+
+      <li>
+        <a href="https://support.activision.com/onlineservices.Call%20of%20Duty:%20Warzone.html" target="_blank" rel="noopener">
+          Call of Duty: Warzone ↗
+        </a>
+      </li>
+
+      <li>
+        <a href="https://support.activision.com/onlineservices.Call%20of%20Duty:%20Black%20Ops%206.html" target="_blank" rel="noopener">
+          Call of Duty: Black Ops 6 ↗
+        </a>
+      </li>
+
+      <li>
+        <a href="https://support.activision.com/onlineservices.Call%20of%20Duty:%20Modern%20Warfare%20III.html" target="_blank" rel="noopener">
+          Call of Duty: Modern Warfare III ↗
+        </a>
+      </li>
+
+      <li>
+        <a href="https://support.activision.com/onlineservices.Call%20of%20Duty:%20Modern%20Warfare%20II.html" target="_blank" rel="noopener">
+          Call of Duty: Modern Warfare II ↗
+        </a>
+      </li>
+
+      <li>
+        <a href="https://support.activision.com/onlineservices.Call%20of%20Duty:%20Vanguard.html" target="_blank" rel="noopener">
+          Call of Duty: Vanguard ↗
+        </a>
+      </li>
+
+      <li>
+        <a href="https://support.activision.com/onlineservices.Call%20of%20Duty:%20Black%20Ops%20Cold%20War.html" target="_blank" rel="noopener">
+          Call of Duty: Black Ops Cold War ↗
+        </a>
+      </li>
+
+      <li>
+        <a href="https://support.activision.com/onlineservices.Call%20of%20Duty:%20Modern%20Warfare.html" target="_blank" rel="noopener">
+          Call of Duty: Modern Warfare ↗
+        </a>
+      </li>
+
+      <li>
+        <a href="https://support.activision.com/onlineservices.Call%20of%20Duty:%20WWII.html" target="_blank" rel="noopener">
+          Call of Duty: WWII ↗
+        </a>
+      </li>
+
+      <li>
+        <a href="https://support.activision.com/onlineservices.Call%20of%20Duty:%20Infinite%20Warfare.html" target="_blank" rel="noopener">
+          Call of Duty: Infinite Warfare ↗
+        </a>
+      </li>
+
+      <li>
+        <a href="https://support.activision.com/onlineservices.Call%20of%20Duty:%20Black%20Ops%204.html" target="_blank" rel="noopener">
+          Call of Duty: Black Ops 4 ↗
+        </a>
+      </li>
+
+      <li>
+        <a href="https://support.activision.com/onlineservices.Call%20of%20Duty:%20Black%20Ops%203.html" target="_blank" rel="noopener">
+          Call of Duty: Black Ops 3 ↗
+        </a>
+      </li>
+
+      <li>
+        <a href="https://support.activision.com/onlineservices.Call%20of%20Duty:%20Advanced%20Warfare.html" target="_blank" rel="noopener">
+          Call of Duty: Advanced Warfare ↗
+        </a>
+      </li>
+
+      <li>
+        <a href="https://support.activision.com/onlineservices.Call%20of%20Duty:%20Ghosts.html" target="_blank" rel="noopener">
+          Call of Duty: Ghosts ↗
+        </a>
+      </li>
+
+      <li>
+        <a href="https://support.activision.com/onlineservices.Call%20of%20Duty:%20Black%20Ops%202.html" target="_blank" rel="noopener">
+          Call of Duty: Black Ops II ↗
+        </a>
+      </li>
+
+      <li>
+        <a href="https://support.activision.com/onlineservices.Tony%20Hawk's%20Pro%20Skater%203%20+%204.html" target="_blank" rel="noopener">
+          Tony Hawk's Pro Skater 3 + 4 ↗
+        </a>
+      </li>
+
+      <li>
+        <a href="https://support.activision.com/onlineservices.Tony%20Hawk's%20Pro%20Skater%201%20+%202.html" target="_blank" rel="noopener">
+          Tony Hawk's Pro Skater 1 + 2 ↗
+        </a>
+      </li>
+
+      <li>
+        <a href="https://support.activision.com/onlineservices.Crash%20Team%20Rumble.html" target="_blank" rel="noopener">
+          Crash Team Rumble ↗
+        </a>
+      </li>
+
+      <li>
+        <a href="https://support.activision.com/onlineservices.Crash%20Bandicoot%204:%20It's%20About%20Time.html" target="_blank" rel="noopener">
+          Crash Bandicoot 4: It's About Time ↗
+        </a>
+      </li>
+
+      <li>
+        <a href="https://support.activision.com/onlineservices.Crash%20Team%20Racing%20Nitro-Fueled.html" target="_blank" rel="noopener">
+          Crash Team Racing Nitro-Fueled ↗
+        </a>
+      </li>
+
+      <li>
+        <a href="https://support.activision.com/onlineservices.Skylanders%20Imaginators.html" target="_blank" rel="noopener">
+          Skylanders Imaginators ↗
+        </a>
+      </li>
+
+      <li>
+        <a href="https://support.activision.com/onlineservices.Skylanders%20SuperChargers.html" target="_blank" rel="noopener">
+          Skylanders SuperChargers ↗
+        </a>
+      </li>
+    </ul>
+
+  </div>
+</div>
+
+<!-- Rockstar Games -->
+<div class="service" data-games="gta gta online rdr rdr2 red dead online rockstar">
+  <button class="service-header">
+    <img
+      src="https://upload.wikimedia.org/wikipedia/commons/5/53/Rockstar_Games_Logo.svg"
+      alt="Rockstar Games"
+      style="width:32px;height:32px;"
+    >
+    <span>Rockstar Games</span>
+    <span class="arrow">▼</span>
+  </button>
+
+  <div class="service-content">
+    <iframe
+      src="https://support.rockstargames.com/servicestatus"
+      style="width:100%; height:650px; border:none; border-radius:8px;"
+      loading="lazy">
+    </iframe>
+
+    <p style="margin-top:10px;">
+      <a
+        href="https://support.rockstargames.com/servicestatus"
+        target="_blank"
+        rel="noopener"
+      >
+        Open official Rockstar service status ↗
+      </a>
+    </p>
+  </div>
+</div>
+
+
+
+
+
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
